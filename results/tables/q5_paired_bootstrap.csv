@@ -1,0 +1,3 @@
+model_A,model_B,observed_diff(A-B),ci95_low,ci95_high,P(diff<=0),B,unit
+GradientBoosting,AdaBoost,0.01259882336565954,0.001363821707202776,0.02384682245522687,0.0138,5000,validation example
+GradientBoosting,LogReg,0.036399532219653974,0.023216712770336163,0.0498545819502828,0.0,5000,validation example

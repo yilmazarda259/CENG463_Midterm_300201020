@@ -1,0 +1,6 @@
+model,share_of_5000_random_weightings
+LogReg,0.9518
+CategoricalNB,0.0254
+GradientBoosting,0.021
+DecisionTree,0.0014
+RandomForest,0.0004

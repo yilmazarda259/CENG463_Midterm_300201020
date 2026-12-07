@@ -1,0 +1,9 @@
+{
+  "best_q2_model": "kNN",
+  "params": {
+    "n_neighbors": 31,
+    "weights": "uniform",
+    "p": 1,
+    "representation": "log1p"
+  }
+}

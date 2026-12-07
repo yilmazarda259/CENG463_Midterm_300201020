@@ -1,0 +1,16 @@
+feature,type,missing,missing_%,n_unique,min,median,max,extreme_%(3IQR),notes
+age,numeric,0,0.0,74,17,37.0,90,0.0,55 rows = 90 (top-coded)
+workclass,categorical,2799,5.7307235575938735,8,,,,,2 levels with <30 rows; top level Private = 73.6%
+fnlwgt,numeric,0,0.0,28523,12285,178144.5,1490400,0.4565742598583187,"census sampling weight, not a personal attribute"
+education,categorical,0,0.0,16,,,,,top level HS-grad = 32.3%; dropped: redundant with education-num
+education-num,numeric,0,0.0,16,1,10.0,16,0.0,1:1 with 'education'
+marital-status,categorical,0,0.0,7,,,,,top level Married-civ-spouse = 45.8%
+occupation,categorical,2809,5.751197739650301,14,,,,,1 levels with <30 rows; top level Prof-specialty = 13.4%
+relationship,categorical,0,0.0,6,,,,,top level Husband = 40.4%; overlaps with sex/marital-status (Husband/Wife)
+race,categorical,0,0.0,5,,,,,top level White = 85.5%; sensitive attribute (fairness risk)
+sex,categorical,0,0.0,2,,,,,top level Male = 66.8%; sensitive attribute (fairness risk)
+capital-gain,numeric,0,0.0,123,0,0.0,99999,8.261332459768232,91.7% zeros; 244 rows = 99999 (cap code)
+capital-loss,numeric,0,0.0,99,0,0.0,4356,4.672208345276607,95.3% zeros
+hours-per-week,numeric,0,0.0,96,1,40.0,99,13.576430121616642,137 rows = 99 (cap)
+native-country,categorical,857,1.7546374022357807,41,,,,,9 levels with <30 rows; top level United-States = 91.3%; sensitive attribute (fairness risk)
+class,target,0,0.0,2,,,,,top level <=50K = 76.1%

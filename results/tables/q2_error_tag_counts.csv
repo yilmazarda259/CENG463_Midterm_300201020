@@ -1,0 +1,11 @@
+error,tag,count
+FN,no capital gain,250
+FN,<= HS education,118
+FN,"high earner, not married-civ-spouse",77
+FN,occupation missing,16
+FN,other,1
+FP,married-civ-spouse,198
+FP,>= Bachelors,84
+FP,long hours,79
+FP,capital gain > 0,38
+FP,occupation missing,1

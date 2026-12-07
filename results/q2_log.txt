@@ -1,0 +1,499 @@
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+LogReg {'C': 0.001, 'class_weight': None, 'representation': 'standard'} 0.6486
+LogReg {'C': 0.001, 'class_weight': None, 'representation': 'log1p'} 0.6657
+LogReg {'C': 0.001, 'class_weight': 'balanced', 'representation': 'standard'} 0.7532
+LogReg {'C': 0.001, 'class_weight': 'balanced', 'representation': 'log1p'} 0.7617
+LogReg {'C': 0.01, 'class_weight': None, 'representation': 'standard'} 0.7634
+LogReg {'C': 0.01, 'class_weight': None, 'representation': 'log1p'} 0.7556
+LogReg {'C': 0.01, 'class_weight': 'balanced', 'representation': 'standard'} 0.7601
+LogReg {'C': 0.01, 'class_weight': 'balanced', 'representation': 'log1p'} 0.7584
+LogReg {'C': 0.1, 'class_weight': None, 'representation': 'standard'} 0.7762
+LogReg {'C': 0.1, 'class_weight': None, 'representation': 'log1p'} 0.7663
+LogReg {'C': 0.1, 'class_weight': 'balanced', 'representation': 'standard'} 0.7696
+LogReg {'C': 0.1, 'class_weight': 'balanced', 'representation': 'log1p'} 0.7659
+LogReg {'C': 1, 'class_weight': None, 'representation': 'standard'} 0.7781
+LogReg {'C': 1, 'class_weight': None, 'representation': 'log1p'} 0.7679
+LogReg {'C': 1, 'class_weight': 'balanced', 'representation': 'standard'} 0.7721
+LogReg {'C': 1, 'class_weight': 'balanced', 'representation': 'log1p'} 0.7654
+LogReg {'C': 10, 'class_weight': None, 'representation': 'standard'} 0.7784
+LogReg {'C': 10, 'class_weight': None, 'representation': 'log1p'} 0.7693
+LogReg {'C': 10, 'class_weight': 'balanced', 'representation': 'standard'} 0.7724
+LogReg {'C': 10, 'class_weight': 'balanced', 'representation': 'log1p'} 0.7654
+LogReg {'C': 100, 'class_weight': None, 'representation': 'standard'} 0.7769
+LogReg {'C': 100, 'class_weight': None, 'representation': 'log1p'} 0.769
+LogReg {'C': 100, 'class_weight': 'balanced', 'representation': 'standard'} 0.7718
+LogReg {'C': 100, 'class_weight': 'balanced', 'representation': 'log1p'} 0.7654
+GaussianNB {'var_smoothing': 1e-09, 'representation': 'standard'} 0.5325
+GaussianNB {'var_smoothing': 1e-09, 'representation': 'log1p'} 0.528
+GaussianNB {'var_smoothing': 1e-07, 'representation': 'standard'} 0.5774
+GaussianNB {'var_smoothing': 1e-07, 'representation': 'log1p'} 0.5716
+GaussianNB {'var_smoothing': 1e-05, 'representation': 'standard'} 0.6318
+GaussianNB {'var_smoothing': 1e-05, 'representation': 'log1p'} 0.616
+GaussianNB {'var_smoothing': 0.001, 'representation': 'standard'} 0.7021
+GaussianNB {'var_smoothing': 0.001, 'representation': 'log1p'} 0.687
+GaussianNB {'var_smoothing': 0.01, 'representation': 'standard'} 0.7378
+GaussianNB {'var_smoothing': 0.01, 'representation': 'log1p'} 0.7214
+GaussianNB {'var_smoothing': 0.1, 'representation': 'standard'} 0.7429
+GaussianNB {'var_smoothing': 0.1, 'representation': 'log1p'} 0.7188
+GaussianNB {'var_smoothing': 0.3, 'representation': 'standard'} 0.7682
+GaussianNB {'var_smoothing': 0.3, 'representation': 'log1p'} 0.7476
+GaussianNB {'var_smoothing': 0.6, 'representation': 'standard'} 0.7203
+GaussianNB {'var_smoothing': 0.6, 'representation': 'log1p'} 0.7463
+GaussianNB {'var_smoothing': 1.0, 'representation': 'standard'} 0.6067
+GaussianNB {'var_smoothing': 1.0, 'representation': 'log1p'} 0.6903
+GaussianNB {'var_smoothing': 2.0, 'representation': 'standard'} 0.5444
+GaussianNB {'var_smoothing': 2.0, 'representation': 'log1p'} 0.6381
+CategoricalNB {'alpha': 0.01, 'n_bins': 5} 0.7502
+CategoricalNB {'alpha': 0.01, 'n_bins': 10} 0.7532
+CategoricalNB {'alpha': 0.01, 'n_bins': 20} 0.7731
+CategoricalNB {'alpha': 0.01, 'n_bins': 30} 0.7712
+CategoricalNB {'alpha': 0.1, 'n_bins': 5} 0.75
+CategoricalNB {'alpha': 0.1, 'n_bins': 10} 0.7531
+CategoricalNB {'alpha': 0.1, 'n_bins': 20} 0.7747
+CategoricalNB {'alpha': 0.1, 'n_bins': 30} 0.771
+CategoricalNB {'alpha': 0.5, 'n_bins': 5} 0.7523
+CategoricalNB {'alpha': 0.5, 'n_bins': 10} 0.7561
+CategoricalNB {'alpha': 0.5, 'n_bins': 20} 0.7751
+CategoricalNB {'alpha': 0.5, 'n_bins': 30} 0.7715
+CategoricalNB {'alpha': 1.0, 'n_bins': 5} 0.7545
+CategoricalNB {'alpha': 1.0, 'n_bins': 10} 0.7548
+CategoricalNB {'alpha': 1.0, 'n_bins': 20} 0.7755
+CategoricalNB {'alpha': 1.0, 'n_bins': 30} 0.7741
+CategoricalNB {'alpha': 2.0, 'n_bins': 5} 0.758
+CategoricalNB {'alpha': 2.0, 'n_bins': 10} 0.7554
+CategoricalNB {'alpha': 2.0, 'n_bins': 20} 0.7752
+CategoricalNB {'alpha': 2.0, 'n_bins': 30} 0.7765
+CategoricalNB {'alpha': 5.0, 'n_bins': 5} 0.763
+CategoricalNB {'alpha': 5.0, 'n_bins': 10} 0.7632
+CategoricalNB {'alpha': 5.0, 'n_bins': 20} 0.7798
+CategoricalNB {'alpha': 5.0, 'n_bins': 30} 0.7745
+CategoricalNB {'alpha': 10.0, 'n_bins': 5} 0.739
+CategoricalNB {'alpha': 10.0, 'n_bins': 10} 0.7435
+CategoricalNB {'alpha': 10.0, 'n_bins': 20} 0.7674
+CategoricalNB {'alpha': 10.0, 'n_bins': 30} 0.7771
+CategoricalNB {'alpha': 20.0, 'n_bins': 5} 0.6329
+CategoricalNB {'alpha': 20.0, 'n_bins': 10} 0.6478
+CategoricalNB {'alpha': 20.0, 'n_bins': 20} 0.6999
+CategoricalNB {'alpha': 20.0, 'n_bins': 30} 0.7046
+CategoricalNB {'alpha': 50.0, 'n_bins': 5} 0.4335
+CategoricalNB {'alpha': 50.0, 'n_bins': 10} 0.4379
+CategoricalNB {'alpha': 50.0, 'n_bins': 20} 0.5154
+CategoricalNB {'alpha': 50.0, 'n_bins': 30} 0.5154
+kNN {'n_neighbors': 1, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.7105
+kNN {'n_neighbors': 1, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7146
+kNN {'n_neighbors': 1, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7154
+kNN {'n_neighbors': 1, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7149
+kNN {'n_neighbors': 1, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7105
+kNN {'n_neighbors': 1, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7146
+kNN {'n_neighbors': 1, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7154
+kNN {'n_neighbors': 1, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7149
+kNN {'n_neighbors': 3, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.7273
+kNN {'n_neighbors': 3, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.735
+kNN {'n_neighbors': 3, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7294
+kNN {'n_neighbors': 3, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7232
+kNN {'n_neighbors': 3, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7247
+kNN {'n_neighbors': 3, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7321
+kNN {'n_neighbors': 3, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7255
+kNN {'n_neighbors': 3, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7197
+kNN {'n_neighbors': 5, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.7391
+kNN {'n_neighbors': 5, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7477
+kNN {'n_neighbors': 5, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7434
+kNN {'n_neighbors': 5, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7503
+kNN {'n_neighbors': 5, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7324
+kNN {'n_neighbors': 5, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7412
+kNN {'n_neighbors': 5, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7374
+kNN {'n_neighbors': 5, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7442
+kNN {'n_neighbors': 11, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.765
+kNN {'n_neighbors': 11, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7733
+kNN {'n_neighbors': 11, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7665
+kNN {'n_neighbors': 11, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7729
+kNN {'n_neighbors': 11, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7517
+kNN {'n_neighbors': 11, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7634
+kNN {'n_neighbors': 11, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7574
+kNN {'n_neighbors': 11, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7682
+kNN {'n_neighbors': 21, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.7689
+kNN {'n_neighbors': 21, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7765
+kNN /Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+{'n_neighbors': 21, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7649
+kNN {'n_neighbors': 21, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7725
+kNN {'n_neighbors': 21, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7599
+kNN {'n_neighbors': 21, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7703
+kNN {'n_neighbors': 21, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7645
+kNN {'n_neighbors': 21, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7687
+kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.771
+kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7805
+kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7715
+kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7693
+kNN {'n_neighbors': 31, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7635
+kNN {'n_neighbors': 31, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7788
+kNN {'n_neighbors': 31, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.766
+kNN {'n_neighbors': 31, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7699
+kNN {'n_neighbors': 51, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.7678
+kNN {'n_neighbors': 51, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7713
+kNN {'n_neighbors': 51, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7625
+kNN {'n_neighbors': 51, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7723
+kNN {'n_neighbors': 51, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7649
+kNN {'n_neighbors': 51, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7713
+kNN {'n_neighbors': 51, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7594
+kNN {'n_neighbors': 51, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7681
+kNN {'n_neighbors': 75, 'weights': 'uniform', 'p': 1, 'representation': 'standard'} 0.7621
+kNN {'n_neighbors': 75, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'} 0.7733
+kNN {'n_neighbors': 75, 'weights': 'uniform', 'p': 2, 'representation': 'standard'} 0.7595
+kNN {'n_neighbors': 75, 'weights': 'uniform', 'p': 2, 'representation': 'log1p'} 0.7658
+kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 1, 'representation': 'standard'} 0.7656
+kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 1, 'representation': 'log1p'} 0.7699
+kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7626
+kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7632
+           model                                                                        params  accuracy  macro_f1   roc_auc    pr_auc     fit_s  predict_s
+0          Dummy                                                                            {}  0.760667  0.432033  0.500000  0.239333  0.035279   0.013823
+1         LogReg                 {'C': 10, 'class_weight': None, 'representation': 'standard'}  0.848333  0.778437  0.904761  0.760928  0.100495   0.015423
+2  CategoricalNB                                                  {'alpha': 5.0, 'n_bins': 20}  0.837000  0.779801  0.900066  0.748358  0.039501   0.015841
+3            kNN  {'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'}  0.845333  0.780549  0.895764  0.728667  0.036394   0.530250
+4     GaussianNB                          {'var_smoothing': 0.3, 'representation': 'standard'}  0.830333  0.768222  0.886355  0.698016  0.040623   0.018307
+           model                      intervention  accuracy  macro_f1  recall_<=50K  recall_>50K  precision_>50K  FN(>50K missed)   FP
+0         LogReg                              none  0.848333  0.778437      0.926819     0.598886        0.720268              288  167
+1         LogReg             class_weight=balanced  0.808000  0.772434      0.790973     0.862117        0.564781               99  477
+2         LogReg  random oversampling (train only)  0.811000  0.774642      0.797108     0.855153        0.570102              104  463
+3            kNN                              none  0.845333  0.780549      0.912796     0.630919        0.694785              265  199
+4            kNN  random oversampling (train only)  0.779000  0.747269      0.744961     0.887187        0.522559               81  582
+5  CategoricalNB                              none  0.837000  0.779801      0.885188     0.683844        0.652058              227  262
+6  CategoricalNB  random oversampling (train only)  0.778667  0.746268      0.746713     0.880223        0.522314               86  578
+                     segment  value     n  positive_rate  error_rate  FN_rate_among_pos  FP_rate_among_neg
+0         married_civ_spouse   True  1361       0.457017    0.283615           0.302251           0.267930
+1         married_civ_spouse  False  1639       0.058572    0.047590           0.802083           0.000648
+2             capital_gain>0   True   242       0.595041    0.219008           0.104167           0.387755
+3             capital_gain>0  False  2758       0.208122    0.149021           0.435540           0.073718
+4   education>=Bachelors(13)   True   736       0.490489    0.202446           0.180055           0.224000
+5   education>=Bachelors(13)  False  2264       0.157686    0.139134           0.560224           0.060304
+6                  hours>=45   True   842       0.408551    0.223278           0.316860           0.158635
+7                  hours>=45  False  2158       0.173309    0.127896           0.417112           0.067265
+8         occupation_missing   True   157       0.114650    0.108280           0.888889           0.007194
+9         occupation_missing  False  2843       0.246219    0.157228           0.355714           0.092394
+10                    age<30   True   902       0.041020    0.045455           0.486486           0.026590
+11                    age<30  False  2098       0.324595    0.201621           0.362702           0.124206
+         n  mean_conf
+error                
+FN     265   0.694948
+FP     199   0.627492
+  error                                  tag  count
+2    FN                      no capital gain    250
+0    FN                      <= HS education    118
+1    FN  high earner, not married-civ-spouse     77
+3    FN                   occupation missing     16
+4    FN                                other      1
+8    FP                   married-civ-spouse    198
+5    FP                         >= Bachelors     84
+7    FP                           long hours     79
+6    FP                     capital gain > 0     38
+9    FP                   occupation missing      1
+best Q2 model: kNN {'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'}

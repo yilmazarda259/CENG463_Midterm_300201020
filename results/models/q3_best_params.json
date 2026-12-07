@@ -1,0 +1,20 @@
+{
+  "Ridge": {
+    "reg__alpha": 1.0
+  },
+  "Lasso": {
+    "reg__alpha": 0.00046415888336127773
+  },
+  "Poly+Ridge": {
+    "poly__degree": 2,
+    "reg__alpha": 100
+  },
+  "DecisionTree": {
+    "max_depth": 15,
+    "min_samples_leaf": 20
+  },
+  "RandomForest": {
+    "max_features": 0.33,
+    "min_samples_leaf": 1
+  }
+}

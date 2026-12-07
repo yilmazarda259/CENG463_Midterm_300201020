@@ -1,0 +1,43 @@
+{
+  "best_params": {
+    "Dummy": {},
+    "LogReg": {
+      "C": 10,
+      "class_weight": null,
+      "representation": "standard"
+    },
+    "CategoricalNB": {
+      "alpha": 5.0,
+      "n_bins": 20
+    },
+    "kNN": {
+      "n_neighbors": 31,
+      "weights": "uniform",
+      "p": 1,
+      "representation": "log1p"
+    }
+  },
+  "nb_variant": "CategoricalNB",
+  "all_best": {
+    "Dummy": {},
+    "LogReg": {
+      "C": 10,
+      "class_weight": null,
+      "representation": "standard"
+    },
+    "CategoricalNB": {
+      "alpha": 5.0,
+      "n_bins": 20
+    },
+    "kNN": {
+      "n_neighbors": 31,
+      "weights": "uniform",
+      "p": 1,
+      "representation": "log1p"
+    },
+    "GaussianNB": {
+      "var_smoothing": 0.3,
+      "representation": "standard"
+    }
+  }
+}

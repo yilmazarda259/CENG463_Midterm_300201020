@@ -1,0 +1,6 @@
+model,params,train_macro_f1,val_macro_f1,val_accuracy,train_time_s,inference_time_s(3000 rows)
+DecisionTree,"{'criterion': 'gini', 'max_depth': 12, 'min_samples_leaf': 50, 'ccp_alpha': 0.0, 'class_weight': None}",0.790115161204634,0.7866691484264965,0.8553333333333333,0.05737816699547693,0.005852708010934293
+RandomForest,"{'n_estimators': 100, 'max_depth': 16, 'max_features': 0.3, 'min_samples_leaf': 1}",0.9334739121154118,0.7998952392723249,0.864,0.2292153330054134,0.02227462502196431
+AdaBoost,"{'n_estimators': 400, 'learning_rate': 1.0, 'base_depth': 2}",0.794415453231494,0.8022376749824442,0.8656666666666667,3.330307000025641,0.08426254201913252
+GradientBoosting,"{'n_estimators': 200, 'learning_rate': 0.3, 'max_depth': 2, 'subsample': 1.0}",0.8388342924810999,0.8148364983481038,0.8736666666666667,1.365428042015992,0.008978332974947989
+kNN,"{'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'}",0.7802101919321458,0.7805489429458782,0.8453333333333334,0.03991429094457999,0.2943049580208026

@@ -1,0 +1,195 @@
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:199: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  mc["weighted_score"] = (crit * W0).sum(1).values
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:212: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /CENG463_Midterm_300201020/src/q5_selection.py:228: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  sc = (crit * w[crit.columns]).sum(1)
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+/Users/ardayilmaz/Desktop/ml take home /.venv/lib/python3.11/site-packages/sklearn/preprocessing/_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 5 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+              model  cv_macro_f1_mean  cv_macro_f1_std  cv_accuracy_mean  cv_accuracy_std  cv_roc_auc_mean                    fold_scores
+0            LogReg          0.772412         0.013664          0.844778         0.011854         0.902220  0.753 0.784 0.764 0.784 0.777
+1     CategoricalNB          0.772353         0.015282          0.835000         0.012826         0.895387  0.748 0.778 0.769 0.786 0.782
+2               kNN          0.764593         0.013936          0.836111         0.009758         0.891365  0.753 0.767 0.748 0.781 0.774
+3      DecisionTree          0.764932         0.015103          0.840000         0.007212         0.895246  0.758 0.777 0.743 0.767 0.780
+4      RandomForest          0.787293         0.010752          0.855556         0.007485         0.910168  0.778 0.783 0.785 0.784 0.806
+5          AdaBoost          0.789699         0.009593          0.857000         0.008095         0.912285  0.779 0.796 0.781 0.791 0.802
+6  GradientBoosting          0.801858         0.010461          0.864444         0.007807         0.918672  0.787 0.805 0.795 0.811 0.811
+            model_A   model_B  observed_diff(A-B)  ci95_low  ci95_high  P(diff<=0)     B                unit
+0  GradientBoosting  AdaBoost            0.012599  0.001364   0.023847      0.0138  5000  validation example
+1  GradientBoosting    LogReg            0.036400  0.023217   0.049855      0.0000  5000  validation example
+              model  val_macro_f1  cv_macro_f1  robust_retained   train_s   infer_s  interpretability(1-5)  implementation(1-5)  weighted_score
+0            LogReg      0.778437     0.772412         0.980400  0.084937  0.005643                      5                    5        0.606050
+1     CategoricalNB      0.779801     0.772353         0.972903  0.037649  0.005191                      4                    4        0.534887
+3      DecisionTree      0.786669     0.764932         0.939667  0.065204  0.006181                      4                    5        0.489614
+4      RandomForest      0.799895     0.787293         0.908874  0.234513  0.021969                      2                    4        0.450320
+6  GradientBoosting      0.814836     0.801858         0.891235  1.324616  0.008322                      1                    3        0.431295
+5          AdaBoost      0.802238     0.789699         0.933934  3.214352  0.084873                      2                    3        0.394869
+2               kNN      0.780549     0.764593         0.974606  0.035627  0.272793                      2                    4        0.356340
+              varied  factor            winner         runner_up    margin
+0        performance     0.0            LogReg     CategoricalNB  0.130769
+1        performance     0.5            LogReg     CategoricalNB  0.093515
+2        performance     1.5  GradientBoosting            LogReg  0.007744
+3        performance     2.0  GradientBoosting      RandomForest  0.104231
+4         robustness     0.0  GradientBoosting      RandomForest  0.025674
+5         robustness     0.5            LogReg     CategoricalNB  0.069728
+6         robustness     1.5            LogReg     CategoricalNB  0.072337
+7         robustness     2.0            LogReg     CategoricalNB  0.073316
+8   interpretability     0.0            LogReg  GradientBoosting  0.029124
+9   interpretability     0.5            LogReg     CategoricalNB  0.056663
+10  interpretability     1.5            LogReg     CategoricalNB  0.083640
+11  interpretability     2.0            LogReg     CategoricalNB  0.094489
+12              cost     0.0            LogReg  GradientBoosting  0.096359
+13              cost     0.5            LogReg     CategoricalNB  0.090908
+14              cost     1.5            LogReg     CategoricalNB  0.054172
+15              cost     2.0            LogReg     CategoricalNB  0.039398
+16    implementation     0.0            LogReg     CategoricalNB  0.023514
+17    implementation     0.5            LogReg     CategoricalNB  0.048592
+18    implementation     1.5            LogReg     CategoricalNB  0.091584
+19    implementation     2.0            LogReg      DecisionTree  0.105851
+LogReg              0.9518
+CategoricalNB       0.0254
+GradientBoosting    0.0210
+DecisionTree        0.0014
+RandomForest        0.0004
+Name: share_of_5000_random_weightings, dtype: float64
+              model selected  accuracy  macro_f1   roc_auc    pr_auc  recall_>50K  precision_>50K  recall_<=50K   macro_f1_ci95
+0             Dummy           0.760667  0.432033  0.500000  0.239333     0.000000        0.000000      1.000000                
+1            LogReg      YES  0.843667  0.772858  0.902233  0.761791     0.596100        0.705107      0.921560  [0.754, 0.791]
+2     CategoricalNB           0.823000  0.769144  0.891001  0.734001     0.710306        0.612245      0.858457                
+3               kNN           0.841333  0.776475  0.894085  0.730938     0.632312        0.681682      0.907099                
+4      DecisionTree           0.849333  0.769988  0.895552  0.758340     0.547354        0.755769      0.944347                
+5      RandomForest           0.856667  0.788635  0.910196  0.790836     0.604457        0.748276      0.936021                
+6          AdaBoost           0.857000  0.788060  0.909771  0.791432     0.598886        0.753065      0.938212                
+7  GradientBoosting           0.863333  0.800240  0.919332  0.807451     0.629526        0.758389      0.936897                

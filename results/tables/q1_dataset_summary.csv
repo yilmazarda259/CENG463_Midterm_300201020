@@ -1,0 +1,10 @@
+quantity,value
+rows (full),48842
+rows (subsample used),15000
+features used (num/cat),6/7
+positive class '>50K' (full) %,23.93
+positive class (subsample) %,23.93
+exact duplicate rows (full),52
+exact duplicate rows (subsample),4
+"duplicate feature vectors with conflicting labels (groups, full)",5
+rows with >=1 missing value (full) %,7.41

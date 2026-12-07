@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrr}
+\toprule
+scenario & cv\_macro\_f1\_mean & cv\_macro\_f1\_std & cv\_roc\_auc\_mean & cv\_roc\_auc\_std \\
+\midrule
+A: 2000 noise-only features, top-20 selection inside CV (VALID) & 0.4773 & 0.0081 & 0.5076 & 0.0125 \\
+A: 2000 noise-only features, top-20 selection on ALL rows (INVALID) & 0.5202 & 0.0036 & 0.5830 & 0.0097 \\
+B: real features, preprocessing inside CV (VALID) & 0.7726 & 0.0113 & 0.9026 & 0.0094 \\
+B: real features, imputation/scaling/encoding on ALL rows (INVALID) & 0.7726 & 0.0113 & 0.9027 & 0.0093 \\
+C: target-encoded group mean computed on ALL rows (INVALID) & 0.8688 & 0.0093 & 0.9680 & 0.0046 \\
+C: same group target encoding learned in training fold only (VALID) & 0.7771 & 0.0100 & 0.9030 & 0.0095 \\
+\bottomrule
+\end{tabular}

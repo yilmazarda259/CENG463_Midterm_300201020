@@ -1,0 +1,52 @@
+{
+  "candidates": {
+    "LogReg": {
+      "C": 10,
+      "class_weight": null,
+      "representation": "standard"
+    },
+    "CategoricalNB": {
+      "alpha": 5.0,
+      "n_bins": 20
+    },
+    "kNN": {
+      "n_neighbors": 31,
+      "weights": "uniform",
+      "p": 1,
+      "representation": "log1p"
+    },
+    "DecisionTree": {
+      "criterion": "gini",
+      "max_depth": 12,
+      "min_samples_leaf": 50,
+      "ccp_alpha": 0.0,
+      "class_weight": null
+    },
+    "RandomForest": {
+      "n_estimators": 100,
+      "max_depth": 16,
+      "max_features": 0.3,
+      "min_samples_leaf": 1
+    },
+    "AdaBoost": {
+      "n_estimators": 400,
+      "learning_rate": 1.0,
+      "base_depth": 2
+    },
+    "GradientBoosting": {
+      "n_estimators": 200,
+      "learning_rate": 0.3,
+      "max_depth": 2,
+      "subsample": 1.0
+    }
+  },
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.2,
+    "interpretability": 0.15,
+    "cost": 0.15,
+    "implementation": 0.1
+  },
+  "selected_model": "LogReg",
+  "rule": "highest weighted multi-criteria score; candidates refit on train+validation with frozen hyper-parameters; default threshold 0.5"
+}

@@ -1,0 +1,32 @@
+{
+  "DecisionTree": {
+    "criterion": "gini",
+    "max_depth": 12,
+    "min_samples_leaf": 50,
+    "ccp_alpha": 0.0,
+    "class_weight": null
+  },
+  "RandomForest": {
+    "n_estimators": 100,
+    "max_depth": 16,
+    "max_features": 0.3,
+    "min_samples_leaf": 1
+  },
+  "AdaBoost": {
+    "n_estimators": 400,
+    "learning_rate": 1.0,
+    "base_depth": 2
+  },
+  "GradientBoosting": {
+    "n_estimators": 200,
+    "learning_rate": 0.3,
+    "max_depth": 2,
+    "subsample": 1.0
+  },
+  "kNN": {
+    "n_neighbors": 31,
+    "weights": "uniform",
+    "p": 1,
+    "representation": "log1p"
+  }
+}
