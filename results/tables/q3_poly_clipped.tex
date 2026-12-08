@@ -1,0 +1,8 @@
+\begin{tabular}{lrrrrl}
+\toprule
+model & train\_RMSE & val\_MAE & val\_RMSE & val\_R2 & selected\_params \\
+\midrule
+Poly+Ridge (no clipping) & 0.6793 & 0.5459 & 2.9077 & -5.1574 & \{'poly\_\_degree': 2, 'reg\_\_alpha': 100\} \\
+Poly+Ridge (features clipped to train 1-99\%) & 0.5700 & 0.4135 & 0.5844 & 0.7513 & \{'poly\_\_degree': 3, 'reg\_\_alpha': 0.1\} \\
+\bottomrule
+\end{tabular}

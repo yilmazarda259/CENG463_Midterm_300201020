@@ -11,6 +11,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import (accuracy_score, average_precision_score,
                              classification_report, confusion_matrix, f1_score,
+                             precision_score, recall_score,
                              precision_recall_curve, roc_auc_score, roc_curve)
 
 from common import (Timer, plt, save_fig, save_json,
@@ -166,18 +167,30 @@ ax[0].legend(fontsize=7)
 ax[1].legend(fontsize=7)
 save_fig(fig, "q2_roc_pr")
 
-# Threshold analysis on validation for the best non-dummy model
+# Threshold analysis on validation: best Q2 model and Logistic Regression.
+# k-NN (k=31) only outputs multiples of 1/31, so its curve is a step function;
+# LogReg gives continuous scores and shows the real effect of moving the threshold.
+# This is an analysis only: the frozen Q5 candidates keep the default 0.5.
 best_model = final_df[final_df.model != "Dummy"].sort_values("macro_f1").iloc[-1].model
 ths = np.linspace(0.05, 0.95, 91)
-f1s = [f1_score(y_val, (probas[best_model] >= t).astype(int), average="macro") for t in ths]
 fig, ax = plt.subplots(figsize=(4.5, 3))
-ax.plot(ths, f1s)
+thr_rows = []
+for name in dict.fromkeys([best_model, "LogReg"]):
+    f1s = [f1_score(y_val, (probas[name] >= t).astype(int), average="macro") for t in ths]
+    ax.plot(ths, f1s, label=name)
+    b = int(np.argmax(f1s))
+    for label, t in [("default 0.5", 0.5), ("best on validation", ths[b])]:
+        p = (probas[name] >= t).astype(int)
+        thr_rows.append({"model": name, "threshold": label, "value": round(float(t), 2),
+                         "macro_f1": f1_score(y_val, p, average="macro"),
+                         "recall_>50K": recall_score(y_val, p), "precision_>50K": precision_score(y_val, p)})
+    if name == best_model:
+        save_table(pd.DataFrame({"threshold": ths, "macro_f1": f1s}).iloc[::10], "q2_threshold_curve")
 ax.axvline(0.5, color="k", ls="--", lw=0.8)
-ax.set(xlabel="decision threshold on P(>50K)", ylabel="val Macro-F1",
-       title=f"Threshold sensitivity: {best_model}")
+ax.set(xlabel="decision threshold on P(>50K)", ylabel="val Macro-F1", title="Threshold sensitivity (validation)")
+ax.legend(fontsize=7)
 save_fig(fig, "q2_threshold")
-thr_df = pd.DataFrame({"threshold": ths, "macro_f1": f1s})
-save_table(thr_df.iloc[::10], "q2_threshold_curve")
+save_table(pd.DataFrame(thr_rows), "q2_threshold_summary")
 
 # ---------------------------------------------------------------------------
 # (d) Class imbalance: controlled interventions (train-only)
@@ -230,7 +243,7 @@ def tag(r):
     t = []
     if r.error == "FN":
         if r["marital-status"] != "Married-civ-spouse":
-            t.append("high earner, not married-civ-spouse")
+            t.append("not married-civ-spouse")
         if r["capital-gain"] == 0:
             t.append("no capital gain")
         if r["education-num"] <= 9:

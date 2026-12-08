@@ -14,6 +14,7 @@
 | `src/q3_regression.py` | Q3: California Housing regression, Ridge/Lasso, complexity curves, residuals |
 | `src/q4_trees_ensembles.py` | Q4: Decision tree, Random Forest, AdaBoost, Gradient Boosting, importances |
 | `src/q5_selection.py` | Q5: CV comparison, robustness, paired bootstrap, multi-criteria selection, final test |
+| `src/q5_extra_sensitivity.py` | Q5(d): winner without the subjective criteria (reads Q5 tables only) |
 | `src/download_data.py` | Downloads the public datasets (only if `data/*.csv` are missing) |
 | `src/make_report_assets.py` | Builds report tables/figures from `results/` into `report/` |
 | `src/environment_info.py` | Writes `results/environment.txt` (hardware/software summary) |

@@ -22,13 +22,27 @@ def esc(s):
             .replace("<=", r"$\le$").replace(">=", r"$\ge$").replace(">", r"$>$").replace("#", r"\#"))
 
 
-def tex(df, name, fmt=None, colfmt=None, size=r"\small"):
+# readable column headers for the report (CSV files keep the original names)
+HEADER = [("macro_f1_ci95", "Macro-F1 95% CI"), ("macro_f1", "Macro-F1"), ("roc_auc", "ROC-AUC"),
+          ("pr_auc", "PR-AUC"), ("accuracy", "Accuracy"), ("cv_", "CV "), ("val_", "val. "),
+          ("train_", "train "), ("_mean", " mean"), ("_std", " sd"), ("_sd", " sd"),
+          ("perm:", "perm. "), ("imp:", "imp. "), ("R2", "R²"), ("_", " ")]
+
+
+def pretty(c):
+    """Turn a CSV column name such as cv_macro_f1_mean into 'CV Macro-F1 mean'."""
+    for a, b in HEADER:
+        c = c.replace(a, b)
+    return c.replace("R²", "$R^2$")
+
+
+def tex(df, name, fmt=None, colfmt=None, size=r"\small", digits=3):
     """Write df as a compact booktabs table to report/tables/<name>.tex."""
     fmt = fmt or {}
     cols = list(df.columns)
     colfmt = colfmt or ("l" + "r" * (len(cols) - 1))
     lines = [size, r"\begin{tabular}{" + colfmt + "}", r"\toprule",
-             " & ".join(esc(c) for c in cols) + r" \\", r"\midrule"]
+             " & ".join(esc(pretty(c)).replace(r"\$R^2\$", "$R^2$") for c in cols) + r" \\", r"\midrule"]
     for _, r in df.iterrows():
         cells = []
         for c in cols:
@@ -38,7 +52,7 @@ def tex(df, name, fmt=None, colfmt=None, size=r"\small"):
             elif c in fmt:
                 cells.append(fmt[c].format(v))
             elif isinstance(v, float):
-                cells.append(f"{v:.4f}")
+                cells.append(f"{v:.{digits}f}")
             else:
                 cells.append(esc(v))
         lines.append(" & ".join(cells) + r" \\")
@@ -102,6 +116,9 @@ tex(c, "q4_comp", {"train_s": "{:.3f}", "infer_s": "{:.3f}"}, "lp{5.6cm}rrrrr", 
 tex(rd("q4_dt_criterion"), "q4_crit")
 tex(rd("q4_rf_tree_correlation"), "q4_rfcorr")
 tex(rd("q4_boosting_staged"), "q4_staged", {"learning_rate": "{}", "best_stage": "{:.0f}"})
+tex(rd("q2_threshold_summary"), "q2_thr", {"value": "{:.2f}"}, "llrrrr")
+tex(rd("q3_poly_clipped"), "q3_clip", colfmt="lrrrrl", size=r"\scriptsize")
+tex(rd("q5_subjective_sensitivity"), "q5_subj", colfmt="p{3.4cm}p{3.6cm}lrlrrr", size=r"\scriptsize")
 fi = rd("q4_feature_importance")
 pv = fi.pivot_table(index="feature", columns="model", values=["impurity_importance", "perm_importance_mean"])
 pv.columns = [f"{'imp' if a.startswith('imp') else 'perm'}:{b}" for a, b in pv.columns]
@@ -115,7 +132,7 @@ tex(cvd, "q5_cv", {"cv_macro_f1_mean": "{:.4f}", "cv_macro_f1_std": "{:.4f}"}, s
 rb = rd("q5_robustness")
 tex(rb, "q5_rob", {c: "{:.3f}" for c in rb.columns[2:]} | {"severity": "{}"}, size=r"\scriptsize")
 bt = rd("q5_paired_bootstrap")
-tex(bt, "q5_boot", {"B": "{:.0f}"}, size=r"\scriptsize")
+tex(bt, "q5_boot", {"B": "{:.0f}"}, size=r"\scriptsize", digits=4)
 mc = rd("q5_multicriteria")
 tex(mc, "q5_mc", {"train_s": "{:.3f}", "infer_s": "{:.3f}"}, size=r"\scriptsize")
 tex(rd("q5_criteria_normalised"), "q5_crit", {c: "{:.3f}" for c in

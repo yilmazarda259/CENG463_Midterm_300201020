@@ -74,6 +74,9 @@ def build(name: str, params: dict | None = None) -> Pipeline:
     if name == "CategoricalNB":
         n_bins = p.pop("n_bins", 10)
         return Pipeline([("pre", _categorical_pre(n_bins)),
+                         # min_categories=60 >= the largest number of codes any column can have
+                         # (up to 30 bins; at most 43 levels incl. "Missing"/unknown for categoricals),
+                         # so a category or bin that is unseen in training still has a smoothed probability
                          ("clf", CategoricalNB(min_categories=60, **p))])
     if name == "kNN":
         rep = p.pop("representation", "standard")

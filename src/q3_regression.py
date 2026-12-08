@@ -9,6 +9,7 @@ already-frozen models (reported separately and never used for choices).
 """
 import numpy as np
 import pandas as pd
+from sklearn.base import BaseEstimator, TransformerMixin
 from sklearn.dummy import DummyRegressor
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.linear_model import Lasso, LinearRegression, Ridge
@@ -223,7 +224,7 @@ ax[1].legend()
 save_table(pd.DataFrame({"degree": degs, "train_RMSE": tr_p, "val_RMSE": va_p}), "q3_poly_curve")
 
 sizes, tr_s, va_s = learning_curve(
-    RandomForestRegressor(n_estimators=100, random_state=SEED, n_jobs=-1,
+    RandomForestRegressor(n_estimators=200, random_state=SEED, n_jobs=-1,
                           **{k: v for k, v in rf_gs.best_params_.items()}),
     X_tr, y_tr, train_sizes=np.linspace(0.1, 1.0, 6), cv=cv,
     scoring="neg_root_mean_squared_error", n_jobs=1)
@@ -274,6 +275,38 @@ rs = pd.DataFrame({
 save_table(rs, "q3_residual_segments")
 print(big.to_string())
 print(rs.to_string())
+
+# Diagnostic (validation only, not part of the frozen test comparison):
+# does clipping the extreme feature values fix the polynomial model?
+# Clip limits are the 1st/99th percentiles of the TRAINING rows (Winsorizer.fit).
+class Winsorizer(BaseEstimator, TransformerMixin):
+    """Clip every column to the [lower, upper] quantiles learned on the training data."""
+
+    def __init__(self, lower=0.01, upper=0.99):
+        self.lower, self.upper = lower, upper
+
+    def fit(self, X, y=None):
+        X = np.asarray(X, dtype=float)
+        self.lo_, self.hi_ = np.quantile(X, self.lower, axis=0), np.quantile(X, self.upper, axis=0)
+        return self
+
+    def transform(self, X):
+        return np.clip(np.asarray(X, dtype=float), self.lo_, self.hi_)
+
+
+poly_clip_gs = GridSearchCV(Pipeline([("clip", Winsorizer()), ("poly", PolynomialFeatures(include_bias=False)),
+                                      ("scale", StandardScaler()), ("reg", Ridge())]),
+                            {"poly__degree": [2, 3], "reg__alpha": [0.1, 1, 10, 100]},
+                            cv=cv, scoring="neg_root_mean_squared_error", n_jobs=-1).fit(X_tr, y_tr)
+clip_rows = []
+for name, m in [("Poly+Ridge (no clipping)", models["Poly+Ridge"]),
+                ("Poly+Ridge (features clipped to train 1-99%)", poly_clip_gs.best_estimator_)]:
+    clip_rows.append({"model": name, "train_RMSE": metrics(y_tr, m.predict(X_tr))["RMSE"],
+                      **{f"val_{k}": v for k, v in metrics(y_val, m.predict(X_val)).items()}})
+clip_df = pd.DataFrame(clip_rows)
+clip_df["selected_params"] = [str(poly_gs.best_params_), str(poly_clip_gs.best_params_)]
+save_table(clip_df, "q3_poly_clipped")
+print(clip_df.to_string())
 
 # Final single evaluation on the test partition of the frozen models
 test_rows = []

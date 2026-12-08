@@ -1,10 +1,10 @@
 error,p_>50K,age,education-num,marital-status,occupation,relationship,sex,capital-gain,capital-loss,hours-per-week,pattern_tags
-FN,0.0,34,9,Never-married,Craft-repair,Not-in-family,Male,0,0,45,"high earner, not married-civ-spouse; no capital gain; <= HS education"
-FN,0.0,22,10,Never-married,Other-service,Own-child,Male,0,0,32,"high earner, not married-civ-spouse; no capital gain"
-FN,0.0,22,10,Never-married,Sales,Not-in-family,Male,0,0,25,"high earner, not married-civ-spouse; no capital gain"
-FN,0.0,53,13,Never-married,Other-service,Not-in-family,Female,0,0,21,"high earner, not married-civ-spouse; no capital gain"
-FN,0.0,30,7,Never-married,Craft-repair,Not-in-family,Male,0,0,45,"high earner, not married-civ-spouse; no capital gain; <= HS education"
-FN,0.0,35,10,Separated,Transport-moving,Not-in-family,Female,0,0,40,"high earner, not married-civ-spouse; no capital gain"
+FN,0.0,34,9,Never-married,Craft-repair,Not-in-family,Male,0,0,45,not married-civ-spouse; no capital gain; <= HS education
+FN,0.0,22,10,Never-married,Other-service,Own-child,Male,0,0,32,not married-civ-spouse; no capital gain
+FN,0.0,22,10,Never-married,Sales,Not-in-family,Male,0,0,25,not married-civ-spouse; no capital gain
+FN,0.0,53,13,Never-married,Other-service,Not-in-family,Female,0,0,21,not married-civ-spouse; no capital gain
+FN,0.0,30,7,Never-married,Craft-repair,Not-in-family,Male,0,0,45,not married-civ-spouse; no capital gain; <= HS education
+FN,0.0,35,10,Separated,Transport-moving,Not-in-family,Female,0,0,40,not married-civ-spouse; no capital gain
 FP,0.9354838709677419,35,13,Married-civ-spouse,Prof-specialty,Husband,Male,5013,0,40,married-civ-spouse; >= Bachelors; capital gain > 0
 FP,0.9032258064516129,40,13,Married-civ-spouse,Exec-managerial,Husband,Male,0,0,60,married-civ-spouse; >= Bachelors; long hours
 FP,0.8709677419354839,53,12,Married-civ-spouse,Exec-managerial,Husband,Male,2407,0,99,married-civ-spouse; capital gain > 0; long hours
