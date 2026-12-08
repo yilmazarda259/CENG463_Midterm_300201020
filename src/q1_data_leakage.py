@@ -142,7 +142,6 @@ for label, n in [("full subsample", len(y_all)), ("small sample", 300), ("tiny s
         strat_rows.append({"setting": f"{label} (n={n})", "sampling": mode,
                            "mean_abs_dev_pp": devs.mean(), "p95_abs_dev_pp": np.quantile(devs, 0.95),
                            "max_abs_dev_pp": devs.max()})
-# minority-class-absent risk in tiny folds: 5-fold random KFold on n=60
 strat_df = pd.DataFrame(strat_rows)
 save_table(strat_df, "q1_stratification", float_fmt="%.3f")
 
@@ -193,8 +192,8 @@ LAST_AUC = []
 
 
 # Scenario A: feature selection on all rows with 2000 pure-noise features.
-# The real signal is removed on purpose (only noise is available) so the true
-# achievable Macro-F1 is that of a coin-flip-like classifier.
+# The real signal is removed on purpose (only noise is available), so an honest
+# procedure can only reach chance level (ROC-AUC ~ 0.5).
 rng = np.random.default_rng(SEED)
 noise = rng.normal(size=(len(ytr), 2000))
 valid_A = Pipeline([("scale", StandardScaler()),
@@ -211,7 +210,7 @@ m, s = cv_f1(invalid_A, noise_sel, ytr)
 leak_rows.append({"scenario": "A: 2000 noise-only features, top-20 selection on ALL rows (INVALID)",
                   "cv_macro_f1_mean": m, "cv_macro_f1_std": s})
 
-# Scenario B: scaling fitted on all rows (real features).
+# Scenario B: imputation/scaling/one-hot encoding fitted on all rows (real features).
 valid_B = Pipeline([("pre", make_preprocessor()), ("clf", LogisticRegression(max_iter=2000))])
 m, s = cv_f1(valid_B, Xtr, ytr)
 leak_rows.append({"scenario": "B: real features, preprocessing inside CV (VALID)",

@@ -33,8 +33,8 @@ pip install -r requirements.txt
 ```
 
 The scripts must run in the order Q1 → Q2 → Q3 → Q4 → Q5 (Q4 reads Q2's
-selected model; Q5 reads Q2 and Q4). Total runtime was about 30 minutes on an
-Apple M2 (8 cores, 8 GB RAM), CPU only. All randomness uses seed 42.
+selected model; Q5 reads Q2 and Q4). Total runtime was about 10 minutes on an
+Apple M2 (8 cores, 8 GB RAM), CPU only; it is slower on a 2-vCPU Google Colab runtime. All randomness uses seed 42.
 
 If the dataset download fails with an SSL certificate error on macOS, run
 `export SSL_CERT_FILE=$(python -c "import certifi; print(certifi.where())")` first.

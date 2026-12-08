@@ -25,7 +25,8 @@ TARGET = "MedHouseVal"
 FEATS = [c for c in df.columns if c != TARGET]
 
 # ---------------------------------------------------------------------------
-# (a) Partition first, then audit on the TRAINING partition
+# (a) Partition first; descriptive audit on the full data (no fitting),
+#     correlations and outlier plots on the TRAINING partition
 # ---------------------------------------------------------------------------
 X, y = df[FEATS], df[TARGET]
 X_tmp, X_test, y_tmp, y_test = train_test_split(X, y, test_size=0.2, random_state=SEED)

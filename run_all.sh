@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduces every table and figure in results/ (approx. 30-40 min on an Apple M2 CPU).
+# Reproduces every table and figure in results/ (about 10 min on an Apple M2 CPU; longer on a 2-vCPU Colab runtime).
 set -euo pipefail
 cd "$(dirname "$0")/src"
 PY=${PYTHON:-python}
