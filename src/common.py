@@ -9,7 +9,6 @@ the same fixed split and the same leakage-safe preprocessing pipeline.
 from __future__ import annotations
 
 import json
-import os
 import time
 from pathlib import Path
 
@@ -17,7 +16,6 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
-import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from sklearn.compose import ColumnTransformer  # noqa: E402
 from sklearn.impute import SimpleImputer  # noqa: E402
@@ -50,7 +48,7 @@ NUM_COLS = ["age", "fnlwgt", "education-num", "capital-gain", "capital-loss",
             "hours-per-week"]
 CAT_COLS = ["workclass", "marital-status", "occupation", "relationship",
             "race", "sex", "native-country"]
-DROPPED_COLS = ["education"]  # 1:1 redundant with education-num (see Q1 audit)
+# "education" is not used: it is a 1:1 relabelling of education-num (see Q1 audit)
 
 
 def load_adult_full() -> pd.DataFrame:
@@ -108,7 +106,8 @@ def make_preprocessor(scale: bool = True, min_frequency: int = 10) -> ColumnTran
 # ----------------------------------------------------------------------------
 
 def save_table(df: pd.DataFrame, name: str, index: bool = False,
-               float_fmt: str = "%.4f", caption: str | None = None) -> None:
+               float_fmt: str = "%.4f") -> None:
+    """Save a results table as CSV and as a LaTeX tabular."""
     df.to_csv(TAB_DIR / f"{name}.csv", index=index)
     tex = df.to_latex(index=index, float_format=lambda x: float_fmt % x,
                       escape=True)
@@ -131,6 +130,8 @@ def load_json(name: str):
 
 
 class Timer:
+    """Context manager measuring wall-clock time in seconds (.elapsed)."""
+
     def __enter__(self):
         self.t0 = time.perf_counter()
         return self
@@ -138,5 +139,3 @@ class Timer:
     def __exit__(self, *a):
         self.elapsed = time.perf_counter() - self.t0
 
-
-N_JOBS = int(os.environ.get("N_JOBS", "-1"))

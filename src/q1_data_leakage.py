@@ -7,11 +7,14 @@ Outputs (results/tables, results/figures):
 import numpy as np
 import pandas as pd
 from matplotlib.patches import FancyBboxPatch
+from sklearn.compose import ColumnTransformer
 from sklearn.feature_selection import SelectKBest, f_classif
+from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import StratifiedKFold, cross_val_score, cross_validate, train_test_split
+from sklearn.metrics import f1_score, roc_auc_score
+from sklearn.model_selection import StratifiedKFold, cross_validate, train_test_split
 from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import StandardScaler
+from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 from common import (CAT_COLS, NUM_COLS, POS_LABEL, SEED, TARGET, load_adult_full,
                     load_adult_subsample, make_preprocessor, plt, save_fig,
@@ -182,13 +185,14 @@ ytr = y_train.reset_index(drop=True)
 leak_rows = []
 
 
-def cv_f1(model, X, y):
+def cv_scores(scenario, model, X, y):
+    """5-fold CV on the training partition; adds one row to the leakage table."""
     r = cross_validate(model, X, y, cv=cv, scoring=["f1_macro", "roc_auc"], n_jobs=-1)
-    LAST_AUC.append((r["test_roc_auc"].mean(), r["test_roc_auc"].std()))
-    return r["test_f1_macro"].mean(), r["test_f1_macro"].std()
-
-
-LAST_AUC = []
+    leak_rows.append({"scenario": scenario,
+                      "cv_macro_f1_mean": r["test_f1_macro"].mean(),
+                      "cv_macro_f1_std": r["test_f1_macro"].std(),
+                      "cv_roc_auc_mean": r["test_roc_auc"].mean(),
+                      "cv_roc_auc_std": r["test_roc_auc"].std()})
 
 
 # Scenario A: feature selection on all rows with 2000 pure-noise features.
@@ -199,26 +203,19 @@ noise = rng.normal(size=(len(ytr), 2000))
 valid_A = Pipeline([("scale", StandardScaler()),
                     ("select", SelectKBest(f_classif, k=20)),
                     ("clf", LogisticRegression(max_iter=2000, class_weight="balanced"))])
-m, s = cv_f1(valid_A, noise, ytr)
-leak_rows.append({"scenario": "A: 2000 noise-only features, top-20 selection inside CV (VALID)",
-                  "cv_macro_f1_mean": m, "cv_macro_f1_std": s})
+cv_scores("A: 2000 noise-only features, top-20 selection inside CV (VALID)", valid_A, noise, ytr)
 sel_all = SelectKBest(f_classif, k=20).fit(StandardScaler().fit_transform(noise), ytr)
 noise_sel = noise[:, sel_all.get_support()]
 invalid_A = Pipeline([("scale", StandardScaler()),
                       ("clf", LogisticRegression(max_iter=2000, class_weight="balanced"))])
-m, s = cv_f1(invalid_A, noise_sel, ytr)
-leak_rows.append({"scenario": "A: 2000 noise-only features, top-20 selection on ALL rows (INVALID)",
-                  "cv_macro_f1_mean": m, "cv_macro_f1_std": s})
+cv_scores("A: 2000 noise-only features, top-20 selection on ALL rows (INVALID)", invalid_A, noise_sel, ytr)
 
 # Scenario B: imputation/scaling/one-hot encoding fitted on all rows (real features).
 valid_B = Pipeline([("pre", make_preprocessor()), ("clf", LogisticRegression(max_iter=2000))])
-m, s = cv_f1(valid_B, Xtr, ytr)
-leak_rows.append({"scenario": "B: real features, preprocessing inside CV (VALID)",
-                  "cv_macro_f1_mean": m, "cv_macro_f1_std": s})
+cv_scores("B: real features, preprocessing inside CV (VALID)", valid_B, Xtr, ytr)
 Xpre_all = make_preprocessor().fit_transform(Xtr)
-m, s = cv_f1(LogisticRegression(max_iter=2000), Xpre_all, ytr)
-leak_rows.append({"scenario": "B: real features, imputation/scaling/encoding on ALL rows (INVALID)",
-                  "cv_macro_f1_mean": m, "cv_macro_f1_std": s})
+cv_scores("B: real features, imputation/scaling/encoding on ALL rows (INVALID)",
+          LogisticRegression(max_iter=2000), Xpre_all, ytr)
 
 # Scenario C: target-derived feature = mean target of a fine-grained group
 # computed on ALL rows, including the row itself (target encoding leakage).
@@ -229,12 +226,10 @@ key = Xtr[grp_cols].astype(object).fillna("NA").astype(str).agg("|".join, axis=1
 te_all = ytr.groupby(key).transform("mean")
 X_leak = Xtr.copy()
 X_leak["te_leaky"] = te_all.values
-from sklearn.compose import ColumnTransformer  # noqa: E402
-from sklearn.impute import SimpleImputer  # noqa: E402
-from sklearn.preprocessing import OneHotEncoder  # noqa: E402
 
 
 def pre_with(extra):
+    """Same preprocessing as common.make_preprocessor, plus extra numeric columns."""
     return ColumnTransformer([
         ("num", Pipeline([("i", SimpleImputer(strategy="median")), ("s", StandardScaler())]),
          NUM_COLS + extra),
@@ -245,13 +240,10 @@ def pre_with(extra):
 
 
 invalid_C = Pipeline([("pre", pre_with(["te_leaky"])), ("clf", LogisticRegression(max_iter=2000))])
-m, s = cv_f1(invalid_C, X_leak, ytr)
-leak_rows.append({"scenario": "C: target-encoded group mean computed on ALL rows (INVALID)",
-                  "cv_macro_f1_mean": m, "cv_macro_f1_std": s})
+cv_scores("C: target-encoded group mean computed on ALL rows (INVALID)", invalid_C, X_leak, ytr)
 
 # valid counterpart: encoding learned inside each training fold only
 fold_scores, fold_auc = [], []
-from sklearn.metrics import f1_score, roc_auc_score  # noqa: E402
 for tr_i, va_i in cv.split(Xtr, ytr):
     k_tr, k_va = key.iloc[tr_i], key.iloc[va_i]
     means = ytr.iloc[tr_i].groupby(k_tr).mean()
@@ -270,11 +262,9 @@ for tr_i, va_i in cv.split(Xtr, ytr):
     fold_scores.append(f1_score(ytr.iloc[va_i], mdl.predict(Xb), average="macro"))
     fold_auc.append(roc_auc_score(ytr.iloc[va_i], mdl.predict_proba(Xb)[:, 1]))
 leak_rows.append({"scenario": "C: same group target encoding learned in training fold only (VALID)",
-                  "cv_macro_f1_mean": np.mean(fold_scores), "cv_macro_f1_std": np.std(fold_scores)})
-LAST_AUC.append((np.mean(fold_auc), np.std(fold_auc)))
+                  "cv_macro_f1_mean": np.mean(fold_scores), "cv_macro_f1_std": np.std(fold_scores),
+                  "cv_roc_auc_mean": np.mean(fold_auc), "cv_roc_auc_std": np.std(fold_auc)})
 leak_df = pd.DataFrame(leak_rows)
-leak_df["cv_roc_auc_mean"] = [a for a, _ in LAST_AUC]
-leak_df["cv_roc_auc_std"] = [b for _, b in LAST_AUC]
 save_table(leak_df, "q1_leakage_demo")
 
 fig, ax = plt.subplots(figsize=(7, 3))

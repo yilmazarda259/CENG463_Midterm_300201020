@@ -4,6 +4,7 @@ Protocol: every candidate is fitted on the TRAIN partition (9,000 rows) and
 scored on the VALIDATION partition (3,000 rows); selection metric = Macro-F1.
 The test partition is not touched here.
 """
+import ast
 import itertools
 
 import numpy as np
@@ -12,7 +13,7 @@ from sklearn.metrics import (accuracy_score, average_precision_score,
                              classification_report, confusion_matrix, f1_score,
                              precision_recall_curve, roc_auc_score, roc_curve)
 
-from common import (CAT_COLS, NUM_COLS, Timer, plt, save_fig, save_json,
+from common import (Timer, plt, save_fig, save_json,
                     save_table, split_adult)
 from models import build, oversample
 
@@ -66,7 +67,7 @@ best = {}
 for name in GRIDS:
     g = grid_df[grid_df.model == name]
     r = g.loc[g.macro_f1.idxmax()]
-    best[name] = eval(r.params)  # params dict (string produced above)
+    best[name] = ast.literal_eval(r.params)  # params were stored as str(dict)
 # Naive Bayes: one family, two representations -> keep the better variant
 nb_best_name = max(["GaussianNB", "CategoricalNB"],
                    key=lambda n: grid_df[grid_df.model == n].macro_f1.max())
@@ -80,29 +81,29 @@ save_json({"best_params": best_params, "nb_variant": nb_best_name,
 # Tuning curves -------------------------------------------------------------
 fig, axes = plt.subplots(1, 4, figsize=(13, 3))
 g = grid_df[grid_df.model == "LogReg"].copy()
-g["C"] = g.params.map(lambda s: eval(s)["C"])
-g["cfg"] = g.params.map(lambda s: f"cw={eval(s)['class_weight']}, {eval(s)['representation']}")
+g["C"] = g.params.map(lambda s: ast.literal_eval(s)["C"])
+g["cfg"] = g.params.map(lambda s: f"cw={ast.literal_eval(s)['class_weight']}, {ast.literal_eval(s)['representation']}")
 for cfg, d in g.groupby("cfg"):
     axes[0].semilogx(d.C, d.macro_f1, marker="o", label=cfg)
 axes[0].set(title="Logistic Regression", xlabel="C (inverse reg. strength)", ylabel="val Macro-F1")
 axes[0].legend(fontsize=6)
 g = grid_df[grid_df.model == "GaussianNB"].copy()
-g["vs"] = g.params.map(lambda s: eval(s)["var_smoothing"])
-g["rep"] = g.params.map(lambda s: eval(s)["representation"])
+g["vs"] = g.params.map(lambda s: ast.literal_eval(s)["var_smoothing"])
+g["rep"] = g.params.map(lambda s: ast.literal_eval(s)["representation"])
 for rep, d in g.groupby("rep"):
     axes[1].semilogx(d.vs, d.macro_f1, marker="o", label=rep)
 axes[1].set(title="Gaussian NB (one-hot + scaled)", xlabel="var_smoothing")
 axes[1].legend(fontsize=6)
 g = grid_df[grid_df.model == "CategoricalNB"].copy()
-g["alpha"] = g.params.map(lambda s: eval(s)["alpha"])
-g["bins"] = g.params.map(lambda s: eval(s)["n_bins"])
+g["alpha"] = g.params.map(lambda s: ast.literal_eval(s)["alpha"])
+g["bins"] = g.params.map(lambda s: ast.literal_eval(s)["n_bins"])
 for b, d in g.groupby("bins"):
     axes[2].semilogx(d.alpha, d.macro_f1, marker="o", label=f"{b} bins")
 axes[2].set(title="Categorical NB (binned)", xlabel="alpha (Laplace smoothing)")
 axes[2].legend(fontsize=6)
 g = grid_df[grid_df.model == "kNN"].copy()
 for key in ["n_neighbors", "weights", "p", "representation"]:
-    g[key] = g.params.map(lambda s, k=key: eval(s)[k])
+    g[key] = g.params.map(lambda s, k=key: ast.literal_eval(s)[k])
 for (w, p_), d in g[g.representation == "standard"].groupby(["weights", "p"]):
     axes[3].plot(d.n_neighbors, d.macro_f1, marker="o", label=f"{w}, p={p_}")
 axes[3].set(title="k-NN (standard repr.)", xlabel="k")

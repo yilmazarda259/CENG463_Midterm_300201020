@@ -10,7 +10,7 @@ from sklearn.inspection import permutation_importance
 from sklearn.metrics import accuracy_score, f1_score
 from sklearn.tree import export_text, plot_tree
 
-from common import NUM_COLS, CAT_COLS, SEED, Timer, load_json, plt, save_fig, save_json, save_table, split_adult
+from common import NUM_COLS, CAT_COLS, SEED, TAB_DIR, Timer, load_json, plt, save_fig, save_json, save_table, split_adult
 from models import build
 
 X_train, X_val, X_test, y_train, y_val, y_test = split_adult()
@@ -82,9 +82,8 @@ fig, ax = plt.subplots(figsize=(14, 5.5))
 plot_tree(small.named_steps["clf"], feature_names=fn, class_names=["<=50K", ">50K"], filled=True,
           proportion=True, rounded=True, fontsize=7, ax=ax, impurity=True)
 save_fig(fig, "q4_small_tree")
-(TXT := __import__("pathlib").Path(__file__).resolve().parents[1] / "results" / "tables" /
- "q4_small_tree_rules.txt").write_text(export_text(small.named_steps["clf"], feature_names=fn,
-                                                     show_weights=True))
+(TAB_DIR / "q4_small_tree_rules.txt").write_text(
+    export_text(small.named_steps["clf"], feature_names=fn, show_weights=True))
 small_f1, small_acc = score(small, X_val, y_val)
 print("small tree val", small_f1, small_acc)
 
