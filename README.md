@@ -6,7 +6,7 @@
 
 | Path | Description |
 |---|---|
-| `report/report.tex`, `report/report.pdf` | LaTeX source report and compiled PDF |
+| `report/report.tex`, `report/report.pdf` | LaTeX source report and compiled PDF (only in the submitted ZIP archive, see below) |
 | `src/common.py` | Data loading, fixed split (seed 42), leakage-safe preprocessing |
 | `src/models.py` | Model factories (every model = preprocessing + estimator Pipeline) |
 | `src/q1_data_leakage.py` | Q1: audit, stratification study, leakage demonstration, protocol diagram |
@@ -43,6 +43,9 @@ If the dataset download fails with an SSL certificate error on macOS, run
 `export SSL_CERT_FILE=$(python -c "import certifi; print(certifi.where())")` first.
 
 ## Compiling the report
+
+The report folder (`report/`) is part of the ZIP archive submitted on Microsoft Teams and is not
+stored in this repository. In the ZIP archive it can be compiled with:
 
 ```bash
 cd report && pdflatex report.tex && pdflatex report.tex
