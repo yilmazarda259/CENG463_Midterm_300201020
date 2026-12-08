@@ -3,6 +3,7 @@ figures into report/ so the report folder compiles stand-alone (e.g. Overleaf)."
 import shutil
 
 import pandas as pd
+from scipy.stats import kendalltau, spearmanr
 
 from common import ROOT
 
@@ -133,6 +134,19 @@ pv.columns = [f"{'imp' if a.startswith('imp') else 'perm'}:{b}" for a, b in pv.c
 pv = pv[[c for c in pv.columns if "RandomForest" in c or "GradientBoosting" in c or "DecisionTree" in c]]
 pv = pv.sort_values("perm:RandomForest", ascending=False).reset_index()
 tex(pv, "q4_fi", {c: "{:.3f}" for c in pv.columns[1:]}, size=r"\scriptsize")
+# rank agreement between impurity and permutation importance (computed from the saved Q4 table)
+rk = []
+for mdl, d in fi.groupby("model"):
+    top_imp = d.nlargest(5, "impurity_importance").feature.tolist()
+    top_perm = d.nlargest(5, "perm_importance_mean").feature.tolist()
+    rk.append({"model": mdl, "spearman": spearmanr(d.impurity_importance, d.perm_importance_mean).statistic,
+               "kendall": kendalltau(d.impurity_importance, d.perm_importance_mean).statistic,
+               "top5_overlap": len(set(top_imp) & set(top_perm)),
+               "only_in_impurity_top5": ", ".join(f for f in top_imp if f not in top_perm) or "--",
+               "only_in_permutation_top5": ", ".join(f for f in top_perm if f not in top_imp) or "--"})
+rk = pd.DataFrame(rk)
+rk.to_csv(T / "q4_importance_rank_agreement.csv", index=False)
+tex(rk, "q4_rank", {"top5_overlap": "{:.0f}"}, colfmt="lrrrll")
 
 # ---------------- Q5
 cvd = rd("q5_cv_scores")

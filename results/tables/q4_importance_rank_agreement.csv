@@ -1,0 +1,5 @@
+model,spearman,kendall,top5_overlap,only_in_impurity_top5,only_in_permutation_top5
+AdaBoost,0.7747252747252747,0.5897435897435896,4,capital-loss,occupation
+DecisionTree,0.9495314728270399,0.851314306390689,5,--,--
+GradientBoosting,0.8791208791208791,0.7179487179487178,4,capital-loss,occupation
+RandomForest,0.8736263736263737,0.7948717948717947,4,fnlwgt,occupation
