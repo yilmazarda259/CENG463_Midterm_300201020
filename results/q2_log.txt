@@ -143,11 +143,11 @@ kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 1, 'representation': 'log1p'
 kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 2, 'representation': 'standard'} 0.7626
 kNN {'n_neighbors': 75, 'weights': 'distance', 'p': 2, 'representation': 'log1p'} 0.7632
            model                                                                        params  accuracy  macro_f1   roc_auc    pr_auc     fit_s  predict_s
-0          Dummy                                                                            {}  0.760667  0.432033  0.500000  0.239333  0.036562   0.013393
-1         LogReg                 {'C': 10, 'class_weight': None, 'representation': 'standard'}  0.848333  0.778437  0.904761  0.760928  0.114845   0.037978
-2  CategoricalNB                                                  {'alpha': 5.0, 'n_bins': 20}  0.837000  0.779801  0.900066  0.748358  0.041584   0.016320
-3            kNN  {'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'}  0.845333  0.780549  0.895764  0.728667  0.040004   0.522993
-4     GaussianNB                          {'var_smoothing': 0.3, 'representation': 'standard'}  0.830333  0.768222  0.886355  0.698016  0.042148   0.019005
+0          Dummy                                                                            {}  0.760667  0.432033  0.500000  0.239333  0.040123   0.016705
+1         LogReg                 {'C': 10, 'class_weight': None, 'representation': 'standard'}  0.848333  0.778437  0.904761  0.760928  0.166835   0.017555
+2  CategoricalNB                                                  {'alpha': 5.0, 'n_bins': 20}  0.837000  0.779801  0.900066  0.748358  0.040752   0.016246
+3            kNN  {'n_neighbors': 31, 'weights': 'uniform', 'p': 1, 'representation': 'log1p'}  0.845333  0.780549  0.895764  0.728667  0.039920   0.605180
+4     GaussianNB                          {'var_smoothing': 0.3, 'representation': 'standard'}  0.830333  0.768222  0.886355  0.698016  0.044715   0.021633
            model                      intervention  accuracy  macro_f1  recall_<=50K  recall_>50K  precision_>50K  FN(>50K missed)   FP
 0         LogReg                              none  0.848333  0.778437      0.926819     0.598886        0.720268              288  167
 1         LogReg             class_weight=balanced  0.808000  0.772434      0.790973     0.862117        0.564781               99  477

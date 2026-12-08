@@ -1,0 +1,4 @@
+                                           scenario                                                                                   weights            winner  winner_score      runner_up  runner_up_score  LogReg_score  GradientBoosting_score
+0                                   default weights  performance 0.40, robustness 0.20, interpretability 0.15, cost 0.15, implementation 0.10            LogReg      0.605117  CategoricalNB         0.534887      0.605117                0.429793
+1       without interpretability and implementation                                              performance 0.53, robustness 0.27, cost 0.20  GradientBoosting      0.573057  CategoricalNB         0.496516      0.473490                0.573057
+2  measured criteria only (performance, robustness)                                                         performance 0.67, robustness 0.33  GradientBoosting      0.666667       AdaBoost         0.595615      0.386509                0.666667

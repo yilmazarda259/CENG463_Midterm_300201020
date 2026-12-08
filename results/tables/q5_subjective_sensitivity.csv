@@ -1,4 +1,4 @@
 scenario,weights,winner,winner_score,runner_up,runner_up_score,LogReg_score,GradientBoosting_score
-default weights,"performance 0.40, robustness 0.20, interpretability 0.15, cost 0.15, implementation 0.10",LogReg,0.6060502370226961,CategoricalNB,0.5348873722667078,0.6060502370226961,0.4312951589693087
-without interpretability and implementation,"performance 0.53, robustness 0.27, cost 0.20",GradientBoosting,0.5750602119590783,CategoricalNB,0.49651649635561046,0.47473364936359497,0.5750602119590783
+default weights,"performance 0.40, robustness 0.20, interpretability 0.15, cost 0.15, implementation 0.10",LogReg,0.605117172409831,CategoricalNB,0.5348873722667078,0.605117172409831,0.42979283379403804
+without interpretability and implementation,"performance 0.53, robustness 0.27, cost 0.20",GradientBoosting,0.5730571117253842,CategoricalNB,0.49651649635561046,0.4734895632131081,0.5730571117253842
 "measured criteria only (performance, robustness)","performance 0.67, robustness 0.33",GradientBoosting,0.6666666666666666,AdaBoost,0.5956149762773966,0.38650863236379135,0.6666666666666666
