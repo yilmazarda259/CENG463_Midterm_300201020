@@ -159,4 +159,11 @@ vt["rank_test"] = vt["test_macro_f1"].rank(ascending=False).astype(int)
 vt = vt.sort_values("rank_test")
 tex(vt, "q5_valtest", {"cv_macro_f1_std": "{:.3f}", "test_minus_val": "{:+.3f}", "test_minus_CV": "{:+.3f}",
                        "rank_CV": "{:.0f}", "rank_test": "{:.0f}"}, size=r"\scriptsize")
+cmt = rd("q5_test_confusion")
+tex(cmt, "q5_cm", {c: "{:.0f}" for c in ["TN", "FP", "FN", "TP", "predicted_>50K", "actual_>50K"]},
+    size=r"\scriptsize")
+sgt = rd("q5_test_segments")
+sgt.columns = [c.replace("_error_rate", " error").replace("_FN_rate_among_pos", " FN rate")
+               .replace("_FP_rate_among_neg", " FP rate").replace("positive_rate", "pos. rate") for c in sgt.columns]
+tex(sgt, "q5_seg", {"n": "{:.0f}"}, size=r"\scriptsize")
 print("report assets written")

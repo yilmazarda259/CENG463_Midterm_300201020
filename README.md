@@ -16,6 +16,7 @@
 | `src/q5_selection.py` | Q5: CV comparison, robustness, paired bootstrap, multi-criteria selection, final test |
 | `src/q4_extra_boosting_grid.py` | Q4(d): extended learning-rate grid for the boosting models (validation only) |
 | `src/q5_extra_sensitivity.py` | Q5(d): winner without the subjective criteria (reads Q5 tables only) |
+| `src/q5_extra_test_analysis.py` | Q5(e): test confusion matrices and error rates by segment for the frozen LogReg and Gradient Boosting (no choices made) |
 | `src/download_data.py` | Downloads the public datasets (only if `data/*.csv` are missing) |
 | `src/make_report_assets.py` | Builds report tables/figures from `results/` into `report/` |
 | `src/environment_info.py` | Writes `results/environment.txt` (hardware/software summary) |
