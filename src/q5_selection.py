@@ -79,6 +79,7 @@ miss_rates = [0.0, 0.1, 0.2, 0.4]
 
 
 def noisy(sev):
+    """Validation copy with Gaussian noise (sev x training sd) on numeric columns; same draw Z for all models."""
     Xc = X_val.copy()
     Xc[NUM_COLS] = (Xc[NUM_COLS].values + sev * Z * train_std.values).clip(min=0)
     Xc[NUM_COLS] = Xc[NUM_COLS].round()
@@ -86,6 +87,7 @@ def noisy(sev):
 
 
 def masked(rate):
+    """Validation copy with values set missing completely at random; same mask U for all models."""
     Xc = X_val.copy()
     cols = NUM_COLS + CAT_COLS
     for j, c in enumerate(cols):
@@ -128,6 +130,7 @@ boot_idx = rng_b.integers(0, len(yv), (B, len(yv)))
 
 
 def paired_boot(a, b):
+    """Paired bootstrap of Macro-F1(a) - Macro-F1(b) over validation rows (same indices for both models)."""
     pa, pb = val_pred[a], val_pred[b]
     d = np.array([f1_score(yv[i], pa[i], average="macro") - f1_score(yv[i], pb[i], average="macro")
                   for i in boot_idx])
@@ -181,6 +184,7 @@ mc = pd.DataFrame({
 
 
 def minmax(s, higher_better=True):
+    """Min-max normalise a criterion to [0, 1]; flip it when lower raw values are better."""
     s = s.astype(float)
     r = (s - s.min()) / (s.max() - s.min()) if s.max() > s.min() else s * 0 + 1
     return r if higher_better else 1 - r

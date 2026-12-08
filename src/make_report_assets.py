@@ -16,12 +16,14 @@ for f in (ROOT / "results" / "figures").glob("*.pdf"):
 
 
 def esc(s):
+    """Escape a cell value for LaTeX and turn <=, >=, > into math symbols."""
     return (str(s).replace("\\", "/").replace("$", r"\$").replace("{", r"\{").replace("}", r"\}")
             .replace("_", r"\_").replace("%", r"\%").replace("&", r"\&")
             .replace("<=", r"$\le$").replace(">=", r"$\ge$").replace(">", r"$>$").replace("#", r"\#"))
 
 
 def tex(df, name, fmt=None, colfmt=None, size=r"\small"):
+    """Write df as a compact booktabs table to report/tables/<name>.tex."""
     fmt = fmt or {}
     cols = list(df.columns)
     colfmt = colfmt or ("l" + "r" * (len(cols) - 1))
@@ -45,6 +47,7 @@ def tex(df, name, fmt=None, colfmt=None, size=r"\small"):
 
 
 def rd(n):
+    """Read results/tables/<n>.csv."""
     return pd.read_csv(T / f"{n}.csv")
 
 

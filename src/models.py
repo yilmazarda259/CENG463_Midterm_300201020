@@ -57,6 +57,7 @@ def _categorical_pre(n_bins):
 
 
 def build(name: str, params: dict | None = None) -> Pipeline:
+    """Return the full Pipeline (preprocessing + estimator) for a model name and parameter dict."""
     p = dict(params or {})
     if name == "Dummy":
         return Pipeline([("pre", make_preprocessor()),

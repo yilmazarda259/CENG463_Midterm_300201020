@@ -52,6 +52,7 @@ CAT_COLS = ["workclass", "marital-status", "occupation", "relationship",
 
 
 def load_adult_full() -> pd.DataFrame:
+    """Load the full Adult CSV (48,842 rows)."""
     df = pd.read_csv(DATA_DIR / "adult.csv")
     for c in df.columns:
         if df[c].dtype == object:
@@ -60,6 +61,7 @@ def load_adult_full() -> pd.DataFrame:
 
 
 def load_adult_subsample() -> pd.DataFrame:
+    """Stratified 15,000-row subsample of Adult (seed 42), used by Q1, Q2, Q4, Q5."""
     df = load_adult_full()
     sub, _ = train_test_split(df, train_size=N_SUBSAMPLE, stratify=df[TARGET],
                               random_state=SEED)
@@ -115,6 +117,7 @@ def save_table(df: pd.DataFrame, name: str, index: bool = False,
 
 
 def save_fig(fig, name: str) -> None:
+    """Save a figure as PNG and PDF in results/figures and close it."""
     fig.tight_layout()
     fig.savefig(FIG_DIR / f"{name}.png", bbox_inches="tight")
     fig.savefig(FIG_DIR / f"{name}.pdf", bbox_inches="tight")
@@ -122,10 +125,12 @@ def save_fig(fig, name: str) -> None:
 
 
 def save_json(obj, name: str) -> None:
+    """Save selected parameters / protocol to results/models/<name>.json."""
     (MODEL_DIR / f"{name}.json").write_text(json.dumps(obj, indent=2, default=str))
 
 
 def load_json(name: str):
+    """Load a JSON file written by save_json."""
     return json.loads((MODEL_DIR / f"{name}.json").read_text())
 
 

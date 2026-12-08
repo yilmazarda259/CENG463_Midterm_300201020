@@ -22,6 +22,7 @@ del X_test, y_test  # never used in Q2
 
 
 def evaluate(model, X=X_val, y=y_val):
+    """Return validation metrics, hard predictions and P(>50K) for a fitted model."""
     pred = model.predict(X)
     proba = model.predict_proba(X)[:, 1]
     return {"accuracy": accuracy_score(y, pred),
@@ -225,6 +226,7 @@ err["confidence"] = np.abs(err["p_>50K"] - 0.5) + 0.5
 
 
 def tag(r):
+    """Rule-based pattern tags for one misclassified validation row (used to group errors)."""
     t = []
     if r.error == "FN":
         if r["marital-status"] != "Married-civ-spouse":

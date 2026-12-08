@@ -18,11 +18,13 @@ del X_test, y_test  # never used in Q4
 
 
 def score(m, X, y):
+    """Macro-F1 and accuracy of a fitted model on (X, y)."""
     p = m.predict(X)
     return f1_score(y, p, average="macro"), accuracy_score(y, p)
 
 
 def run_grid(name, grid):
+    """Fit every grid configuration on train and score it on train and validation."""
     rows = []
     for vals in itertools.product(*grid.values()):
         params = dict(zip(grid, vals))
@@ -156,6 +158,7 @@ save_table(gb, "q4_gb_grid")
 
 
 def best_of(df, grid, ints=("n_estimators", "base_depth", "max_depth")):
+    """Parameters of the best validation Macro-F1 row, with integer parameters cast back to int."""
     b = df.loc[df.val_macro_f1.idxmax(), list(grid)].to_dict()
     return {k: (int(v) if k in ints else float(v)) for k, v in b.items()}
 

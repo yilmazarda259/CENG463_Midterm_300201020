@@ -83,6 +83,7 @@ cv = KFold(5, shuffle=True, random_state=SEED)
 
 
 def lin(est):
+    """Linear model with StandardScaler inside the pipeline (scaling fitted on training rows only)."""
     return Pipeline([("scale", StandardScaler()), ("reg", est)])
 
 
@@ -120,6 +121,7 @@ print(best_cfg)
 
 
 def metrics(y_true, p):
+    """MAE, RMSE and R^2 (target units: $100,000)."""
     return {"MAE": mean_absolute_error(y_true, p),
             "RMSE": np.sqrt(mean_squared_error(y_true, p)),
             "R2": r2_score(y_true, p)}

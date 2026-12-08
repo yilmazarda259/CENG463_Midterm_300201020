@@ -123,6 +123,7 @@ p_all = y_all.mean()
 
 
 def deviation_study(y, n_rep=500, test_size=0.2):
+    """Max class-share deviation (pp) of the two parts of repeated 80/20 splits, stratified vs random."""
     out = {"stratified": [], "random": []}
     idx = np.arange(len(y))
     for r in range(n_rep):
@@ -288,12 +289,14 @@ ax.grid(False)
 
 
 def box(x, y, w, h, text, color):
+    """Draw one rounded box of the protocol diagram."""
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.05", fc=color,
                                 ec="black", lw=0.8))
     ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=7.5)
 
 
 def arrow(x1, y1, x2, y2):
+    """Draw one arrow of the protocol diagram."""
     ax.annotate("", xy=(x2, y2), xytext=(x1, y1), arrowprops=dict(arrowstyle="->", lw=1))
 
 
