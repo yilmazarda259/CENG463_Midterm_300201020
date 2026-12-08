@@ -281,40 +281,72 @@ save_fig(fig, "q1_leakage_demo")
 # ---------------------------------------------------------------------------
 # (e) Experimental protocol diagram
 # ---------------------------------------------------------------------------
-fig, ax = plt.subplots(figsize=(9, 4.2))
-ax.set_xlim(0, 10)
-ax.set_ylim(0, 6)
+fig, ax = plt.subplots(figsize=(9.5, 7.2))
+ax.set_xlim(0, 12)
+ax.set_ylim(0, 10.4)
 ax.axis("off")
 ax.grid(False)
 
 
-def box(x, y, w, h, text, color):
-    """Draw one rounded box of the protocol diagram."""
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.05", fc=color,
-                                ec="black", lw=0.8))
-    ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=7.5)
+def box(x, y, w, h, text, dashed=False, bold_first=False):
+    """Draw one black-and-white box of the protocol diagram (dashed = test data)."""
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.04,rounding_size=0.12",
+                                fc="white", ec="black", lw=1.1, ls="--" if dashed else "-"))
+    lines = text.split("\n")
+    if bold_first:
+        ax.text(x + w / 2, y + h - 0.32, lines[0], ha="center", va="center", fontsize=8.5,
+                fontweight="bold")
+        ax.text(x + w / 2, y + (h - 0.45) / 2, "\n".join(lines[1:]), ha="center", va="center",
+                fontsize=7.8, linespacing=1.35)
+    else:
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=8, linespacing=1.35)
 
 
-def arrow(x1, y1, x2, y2):
-    """Draw one arrow of the protocol diagram."""
-    ax.annotate("", xy=(x2, y2), xytext=(x1, y1), arrowprops=dict(arrowstyle="->", lw=1))
+def arrow(x1, y1, x2, y2, dashed=False):
+    """Draw one black arrow of the protocol diagram."""
+    ax.annotate("", xy=(x2, y2), xytext=(x1, y1),
+                arrowprops=dict(arrowstyle="-|>", lw=1.0, color="black", mutation_scale=11,
+                                linestyle="--" if dashed else "-"))
 
 
-box(0.1, 4.6, 2.2, 1.0, "Adult (48,842 rows)\nstratified subsample\nn=15,000 (seed 42)", "#EAEAF2")
-box(3.0, 4.6, 2.4, 1.0, "Stratified split (seed 42)\ntrain 9,000 / val 3,000 /\ntest 3,000", "#EAEAF2")
-box(6.1, 4.6, 3.7, 1.0, "TEST SET (3,000)\nlocked until Q5(e): one final evaluation\nof frozen candidates", "#F4CCCC")
-box(0.1, 2.5, 3.0, 1.4, "Training set only\nPipeline.fit: impute -> scale ->\none-hot (min_freq=10,\nunknown -> infrequent) -> model", "#D9EAD3")
-box(3.6, 2.5, 3.0, 1.4, "Model selection\n- validation set (Q2, Q4 grids)\n- 5-fold strat. CV on train (Q1d, Q5a)\nmetric: Macro-F1", "#D9EAD3")
-box(7.1, 2.5, 2.7, 1.4, "Validation-only analyses\nerror analysis, permutation\nimportance, robustness,\npaired bootstrap", "#FFF2CC")
-box(2.0, 0.3, 3.4, 1.4, "Freeze hyper-parameters and\nselection rule (multi-criteria\nscore, Q5d); refit on\ntrain+validation", "#CFE2F3")
-box(6.1, 0.3, 3.7, 1.4, "Single test evaluation of all\nfrozen candidates; report metrics;\nNO further changes", "#F4CCCC")
-arrow(2.3, 5.1, 3.0, 5.1)
-arrow(5.4, 5.1, 6.1, 5.1)
-arrow(4.2, 4.6, 1.6, 3.9)
-arrow(3.1, 3.2, 3.6, 3.2)
-arrow(6.6, 3.2, 7.1, 3.2)
-arrow(5.1, 2.5, 3.7, 1.7)
-arrow(5.4, 1.0, 6.1, 1.0)
+# 1) data
+box(0.3, 9.0, 3.4, 1.1, "Adult / Census Income\n48,842 rows, 14 features", bold_first=True)
+box(4.3, 9.0, 3.4, 1.1, "Stratified subsample\nn = 15,000 (seed 42)", bold_first=True)
+box(8.3, 9.0, 3.4, 1.1, "Stratified 60/20/20 split\nseed 42, before any fitting", bold_first=True)
+arrow(3.75, 9.55, 4.25, 9.55)
+arrow(7.75, 9.55, 8.25, 9.55)
+# 2) partitions (bus from the split box)
+ax.plot([10.0, 10.0], [8.95, 8.55], color="black", lw=1.0)
+ax.plot([2.0, 10.0], [8.55, 8.55], color="black", lw=1.0)
+for xc in (2.0, 6.0, 10.0):
+    arrow(xc, 8.55, xc, 8.05, dashed=(xc == 10.0))
+box(0.3, 6.9, 3.4, 1.1, "Training set\n9,000 rows", bold_first=True)
+box(4.3, 6.9, 3.4, 1.1, "Validation set\n3,000 rows", bold_first=True)
+box(8.3, 6.9, 3.4, 1.1, "Test set\n3,000 rows, locked", dashed=True, bold_first=True)
+# 3) development (train + validation only)
+box(0.3, 3.9, 3.4, 2.4, "Fit on training rows only\nimpute, scale, one-hot\n(min_frequency = 10,\nunknown -> infrequent), model\n\n5-fold stratified CV inside\nthe training set (Q1d, Q5a)",
+    bold_first=True)
+box(4.3, 3.9, 3.4, 2.4, "Model selection\ngrids scored on validation\n(Q2, Q4), metric: Macro-F1\n\nvalidation-only analyses:\nerrors, permutation importance,\nrobustness, paired bootstrap",
+    bold_first=True)
+arrow(2.0, 6.85, 2.0, 6.35)
+arrow(6.0, 6.85, 6.0, 6.35)
+arrow(3.75, 5.1, 4.25, 5.1)
+ax.text(4.0, 5.3, "fitted\nmodels", ha="center", va="bottom", fontsize=6.5)
+box(8.3, 3.9, 3.4, 2.4, "Not used during\ndevelopment\n\nno tuning, no threshold\nchoice, no feature selection\non test data", dashed=True)
+arrow(10.0, 6.85, 10.0, 6.35, dashed=True)
+# 4) freeze and final evaluation
+box(0.3, 1.0, 7.4, 2.2, "Freeze (Q5d)\nhyper-parameters, weights and selection rule\nsaved to q5_frozen_protocol.json\nrefit all candidates on train + validation (12,000 rows)",
+    bold_first=True)
+box(8.3, 1.0, 3.4, 2.2, "Final evaluation (Q5e)\nonce, on the test set\nreport metrics,\nno changes afterwards", dashed=True,
+    bold_first=True)
+arrow(6.0, 3.85, 6.0, 3.25)
+arrow(2.0, 3.85, 2.0, 3.25)
+arrow(7.75, 2.1, 8.25, 2.1)
+arrow(10.0, 3.85, 10.0, 3.25, dashed=True)
+ax.plot([8.3, 8.9], [0.45, 0.45], color="black", lw=1.0, ls="--")
+ax.text(9.0, 0.45, "test data (used once)", va="center", fontsize=7)
+ax.plot([4.7, 5.3], [0.45, 0.45], color="black", lw=1.0)
+ax.text(5.4, 0.45, "development data", va="center", fontsize=7)
 save_fig(fig, "q1_protocol_diagram")
 
 print(audit.to_string())

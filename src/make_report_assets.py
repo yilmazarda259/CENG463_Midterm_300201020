@@ -116,6 +116,7 @@ tex(c, "q4_comp", {"train_s": "{:.3f}", "infer_s": "{:.3f}"}, "lp{5.6cm}rrrrr", 
 tex(rd("q4_dt_criterion"), "q4_crit")
 tex(rd("q4_rf_tree_correlation"), "q4_rfcorr")
 tex(rd("q4_boosting_staged"), "q4_staged", {"learning_rate": "{}", "best_stage": "{:.0f}"})
+tex(rd("q4_extra_boosting_summary"), "q4_extra", {"learning_rate": "{}", "n_estimators": "{:.0f}"}, "lrrrrl")
 tex(rd("q2_threshold_summary"), "q2_thr", {"value": "{:.2f}"}, "llrrrr")
 tex(rd("q3_poly_clipped"), "q3_clip", colfmt="lrrrrl", size=r"\scriptsize")
 tex(rd("q5_subjective_sensitivity"), "q5_subj", colfmt="p{3.4cm}p{3.6cm}lrlrrr", size=r"\scriptsize")

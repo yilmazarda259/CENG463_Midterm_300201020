@@ -1,0 +1,50 @@
+           feature         type  missing  missing_%  n_unique    min    median      max  extreme_%(3IQR)                                                                                         notes
+0              age      numeric        0   0.000000        74     17      37.0       90         0.000000                                                                      55 rows = 90 (top-coded)
+1        workclass  categorical     2799   5.730724         8                                        NaN                                             2 levels with <30 rows; top level Private = 73.6%
+2           fnlwgt      numeric        0   0.000000     28523  12285  178144.5  1490400         0.456574                                              census sampling weight, not a personal attribute
+3        education  categorical        0   0.000000        16                                        NaN                              top level HS-grad = 32.3%; dropped: redundant with education-num
+4    education-num      numeric        0   0.000000        16      1      10.0       16         0.000000                                                                          1:1 with 'education'
+5   marital-status  categorical        0   0.000000         7                                        NaN                                                          top level Married-civ-spouse = 45.8%
+6       occupation  categorical     2809   5.751198        14                                        NaN                                      1 levels with <30 rows; top level Prof-specialty = 13.4%
+7     relationship  categorical        0   0.000000         6                                        NaN                    top level Husband = 40.4%; overlaps with sex/marital-status (Husband/Wife)
+8             race  categorical        0   0.000000         5                                        NaN                                  top level White = 85.5%; sensitive attribute (fairness risk)
+9              sex  categorical        0   0.000000         2                                        NaN                                   top level Male = 66.8%; sensitive attribute (fairness risk)
+10    capital-gain      numeric        0   0.000000       123      0       0.0    99999         8.261332                                                      91.7% zeros; 244 rows = 99999 (cap code)
+11    capital-loss      numeric        0   0.000000        99      0       0.0     4356         4.672208                                                                                   95.3% zeros
+12  hours-per-week      numeric        0   0.000000        96      1      40.0       99        13.576430                                                                           137 rows = 99 (cap)
+13  native-country  categorical      857   1.754637        41                                        NaN  9 levels with <30 rows; top level United-States = 91.3%; sensitive attribute (fairness risk)
+14           class       target        0   0.000000         2                                        NaN                                                                       top level <=50K = 76.1%
+                                                           quantity  value
+0                                                       rows (full)  48842
+1                                             rows (subsample used)  15000
+2                                           features used (num/cat)    6/7
+3                                    positive class '>50K' (full) %  23.93
+4                                      positive class (subsample) %  23.93
+5                                       exact duplicate rows (full)     52
+6                                  exact duplicate rows (subsample)      4
+7  duplicate feature vectors with conflicting labels (groups, full)      5
+8                              rows with >=1 missing value (full) %   7.41
+    partition      n  positive_%
+0       train   9000   23.922222
+1  validation   3000   23.933333
+2        test   3000   23.933333
+3       total  15000   23.926667
+                    setting    sampling  mean_abs_dev_pp  p95_abs_dev_pp  max_abs_dev_pp
+0  full subsample (n=15000)  stratified         0.006667        0.006667        0.006667
+1  full subsample (n=15000)      random         0.590200        1.441667        2.560000
+2      small sample (n=300)  stratified         0.666667        0.666667        0.666667
+3      small sample (n=300)      random         3.939333        9.333333       16.000000
+4        tiny sample (n=60)  stratified         1.666667        1.666667        1.666667
+5        tiny sample (n=60)      random         9.310000       23.333333       35.000000
+                                                              item value
+0                         encoded feature dimension (fit on train)    78
+1  unknown categories in validation (handled by infrequent/ignore)    {}
+2  train median imputation value: none needed for numeric (no NaN)     0
+3                      categorical NaN -> explicit 'Missing' level  1144
+                                                              scenario  cv_macro_f1_mean  cv_macro_f1_std  cv_roc_auc_mean  cv_roc_auc_std
+0      A: 2000 noise-only features, top-20 selection inside CV (VALID)          0.477344         0.008052         0.507616        0.012526
+1  A: 2000 noise-only features, top-20 selection on ALL rows (INVALID)          0.520198         0.003614         0.582950        0.009748
+2                    B: real features, preprocessing inside CV (VALID)          0.772619         0.011296         0.902649        0.009366
+3  B: real features, imputation/scaling/encoding on ALL rows (INVALID)          0.772582         0.011331         0.902652        0.009263
+4          C: target-encoded group mean computed on ALL rows (INVALID)          0.868774         0.009290         0.967958        0.004637
+5  C: same group target encoding learned in training fold only (VALID)          0.777070         0.009981         0.903038        0.009541
