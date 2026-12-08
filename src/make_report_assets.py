@@ -106,7 +106,14 @@ tex(rd("q3_correlated_coef_bootstrap"), "q3_boot", size=r"\scriptsize")
 tex(rd("q3_large_residuals").drop(columns=["row_id"]), "q3_resid", {c: "{:.2f}" for c in
     ["MedInc", "AveRooms", "AveBedrms", "AveOccup", "actual", "predicted", "residual"]}, size=r"\scriptsize")
 tex(rd("q3_residual_segments"), "q3_resseg", {"n": "{:.0f}"})
-tex(rd("q3_test_metrics"), "q3_test")
+tex(rd("q3_test_metrics").assign(R2=lambda d: d.R2.round(3) + 0.0), "q3_test")  # +0.0 avoids -0.000
+# validation vs. test for the frozen regression models (both fitted on the training part only)
+qt = m[["model", "val_RMSE", "val_R2"]].merge(rd("q3_test_metrics")[["model", "RMSE", "R2"]], on="model")
+qt = qt.rename(columns={"RMSE": "test_RMSE", "R2": "test_R2"})
+qt["delta_RMSE"] = qt["test_RMSE"] - qt["val_RMSE"]
+qt[["val_R2", "test_R2"]] = qt[["val_R2", "test_R2"]].round(3) + 0.0  # avoid printing -0.000
+tex(qt[["model", "val_RMSE", "test_RMSE", "delta_RMSE", "val_R2", "test_R2"]], "q3_valtest",
+    {"delta_RMSE": "{:+.3f}"})
 
 # ---------------- Q4
 c = rd("q4_comparison")
@@ -142,4 +149,14 @@ tex(rd("q5_sensitivity_oat"), "q5_oat", {"factor": "{}", "margin": "{:.3f}"}, si
 tex(rd("q5_sensitivity_dirichlet"), "q5_dir", colfmt="lr")
 tt = rd("q5_test_results")
 tex(tt, "q5_test", colfmt="llrrrrrrrl", size=r"\scriptsize")
+# validation, 5-fold CV and test Macro-F1 side by side for the seven frozen candidates
+vt = mc[["model", "val_macro_f1"]].merge(cvd[["model", "cv_macro_f1_mean", "cv_macro_f1_std"]], on="model")
+vt = vt.merge(tt[["model", "macro_f1"]].rename(columns={"macro_f1": "test_macro_f1"}), on="model")
+vt["test_minus_val"] = vt["test_macro_f1"] - vt["val_macro_f1"]
+vt["test_minus_CV"] = vt["test_macro_f1"] - vt["cv_macro_f1_mean"]
+vt["rank_CV"] = vt["cv_macro_f1_mean"].rank(ascending=False).astype(int)
+vt["rank_test"] = vt["test_macro_f1"].rank(ascending=False).astype(int)
+vt = vt.sort_values("rank_test")
+tex(vt, "q5_valtest", {"cv_macro_f1_std": "{:.3f}", "test_minus_val": "{:+.3f}", "test_minus_CV": "{:+.3f}",
+                       "rank_CV": "{:.0f}", "rank_test": "{:.0f}"}, size=r"\scriptsize")
 print("report assets written")
